@@ -1,4 +1,4 @@
-# Saltwick Studio
+# Studio Saltwick 
 
 A small independent games studio in Sheffield, run by me, [James Dodd](https://jamesdodd.com).
 
@@ -19,4 +19,4 @@ I'm making **The Tales of Saltwick Isles**, a cosy adventure with optional comba
 
 ## About me
 
-I first made games at university back in 2002, then spent years building web games at creative agencies: endless runners, quick-fire microgames, and games for health, education and awareness campaigns. Alongside that I've spent 15+ years in photography, video, design and digital products, working with the BBC, the NHS and the University of Sheffield among others. Saltwick Studio is where it all comes back to games.
+I first made games at university back in 2002, then spent years building web games at creative agencies: endless runners, quick-fire microgames, and games for health, education and awareness campaigns. Alongside that I've spent 15+ years in photography, video, design and digital products, working with the BBC, the NHS and the University of Sheffield among others. Studio Saltwick is where it all comes back to games.
