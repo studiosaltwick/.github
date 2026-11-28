@@ -15,7 +15,7 @@ I'm making **The Tales of Saltwick Isles**, a cosy adventure with optional comba
 
 | App | What it does |
 | --- | --- |
-| [Boundary](https://github.com/studiosaltwick/boundary) ([site](https://studiosaltwick.github.io/boundary/)) | A small macOS menu-bar app I made to keep work out of my time off while building Saltwick. |
+| [Boundary](https://github.com/studiosaltwick/boundary) ([site](https://boundary.studiosaltwick.com/)) | A small macOS menu-bar app I made to keep work out of my time off while building Saltwick. |
 
 ## About me
 
