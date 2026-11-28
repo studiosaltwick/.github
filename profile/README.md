@@ -8,14 +8,14 @@ I'm making **The Tales of Saltwick Isles**, a cosy adventure with optional comba
 
 | Addon | What it does |
 | --- | --- |
-| [kaykit-palette-adjust](https://github.com/saltwickstudio/kaykit-palette-adjust) | Recolour single swatches on palette-textured models like the KayKit packs: hue, saturation, brightness, metallic, emission and more, per swatch. |
-| [terrain3d-path](https://github.com/saltwickstudio/terrain3d-path) | Paint styled paths and roads onto Terrain3D: seven ready-made styles, branches and crossroads that merge, blended or edged ends, and real 3D stones scattered along a path. |
+| [kaykit-palette-adjust](https://github.com/studiosaltwick/kaykit-palette-adjust) | Recolour single swatches on palette-textured models like the KayKit packs: hue, saturation, brightness, metallic, emission and more, per swatch. |
+| [terrain3d-path](https://github.com/studiosaltwick/terrain3d-path) | Paint styled paths and roads onto Terrain3D: seven ready-made styles, branches and crossroads that merge, blended or edged ends, and real 3D stones scattered along a path. |
 
 ## Apps
 
 | App | What it does |
 | --- | --- |
-| [Boundary](https://github.com/saltwickstudio/boundary) ([site](https://saltwickstudio.github.io/boundary/)) | A small macOS menu-bar app I made to keep work out of my time off while building Saltwick. |
+| [Boundary](https://github.com/studiosaltwick/boundary) ([site](https://studiosaltwick.github.io/boundary/)) | A small macOS menu-bar app I made to keep work out of my time off while building Saltwick. |
 
 ## About me
 
